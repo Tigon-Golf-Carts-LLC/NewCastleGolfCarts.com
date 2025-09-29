@@ -33,15 +33,11 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
           <div className="flex items-center space-x-3">
-            <div className="rounded-lg">
-              <img 
-                src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="New Castle Golf Carts Logo" 
-                className="h-20 w-20 object-contain"
-              />
-            </div>
             <Link href="/">
-              <div className="cursor-pointer">
+              <div className="cursor-pointer flex items-center space-x-3">
+                <div className="w-16 h-16 bg-theme-primary rounded-lg flex items-center justify-center">
+                  <div className="text-white font-bold text-lg">NC</div>
+                </div>
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
                   NEW CASTLE<br />
                   GOLF CARTS
@@ -92,6 +88,21 @@ export default function Navigation() {
                   <DropdownMenuItem asChild>
                     <Link href="/middletown-golf-carts" className="w-full">
                       Middletown
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/new-castle-golf-carts" className="w-full">
+                      New Castle
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/smyrna-golf-carts" className="w-full">
+                      Smyrna
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/clayton-golf-carts" className="w-full">
+                      Clayton
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -190,6 +201,27 @@ export default function Navigation() {
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       Middletown
+                    </Link>
+                    <Link
+                      href="/new-castle-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      New Castle
+                    </Link>
+                    <Link
+                      href="/smyrna-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Smyrna
+                    </Link>
+                    <Link
+                      href="/clayton-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Clayton
                     </Link>
                   </div>
                   
