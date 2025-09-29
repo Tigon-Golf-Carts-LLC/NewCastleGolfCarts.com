@@ -365,13 +365,13 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99351.52!2d-75.3400!3d38.6800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b8e3c0b8c3b3d7%3A0x6f5e8c5e8c5e8c5e!2sSussex%20County%2C%20DE%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196731.94659288158!2d-75.52765779643555!3d39.66247009999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6e8c0b8c3b3d7%3A0x6f5e8c5e8c5e8c5e!2sNew%20Castle%20County%2C%20DE%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Sussex County, DE Map"
+                  title="New Castle County, DE Map"
                 />
               </div>
             </div>
@@ -379,7 +379,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Lackawanna County Municipalities Section */}
+      {/* New Castle County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
@@ -393,7 +393,7 @@ export default function HomePage() {
             {[...locationsData.municipalities, ...locationsData.communities].slice(0, 24).map((location: {name: string, slug: string, type?: string}) => (
               <Link 
                 key={location.slug} 
-                href={`/new-castle-county/${location.slug}`} 
+                href={`/${location.slug}-golf-carts`} 
                 className="bg-blue-50 hover:bg-blue-100 p-3 rounded-lg transition-colors"
               >
                 <div className="text-sm font-semibold text-blue-700">
