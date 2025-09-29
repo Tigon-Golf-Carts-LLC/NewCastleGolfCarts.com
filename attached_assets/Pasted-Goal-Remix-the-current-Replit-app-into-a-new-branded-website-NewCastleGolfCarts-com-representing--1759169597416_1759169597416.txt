@@ -1,0 +1,278 @@
+Goal:
+Remix the current Replit app into a new branded website: NewCastleGolfCarts.com, representing New Castle Golf Carts. This site will target New Castle County, Delaware, with pages for towns, incorporated communities, and unincorporated areas, fully optimized for local SEO and scalable navigation.
+
+Step 1: Global Rebrand
+
+Replace All Branding:
+
+Update all references of the old brand to New Castle Golf Carts.
+
+Update <title>, <meta> tags, and headings (<h1>, <h2>, <h3>) to reflect the new name and county.
+
+Update File and Folder Names:
+
+Rename all assets and directories:
+
+/public/images/old-logo.png → /public/images/new-castle-golf-carts-logo.png
+
+/pages/old-brand/ → /pages/new-castle-golf-carts/
+
+Adjust imports and routing references to prevent broken links.
+
+Step 2: Core County Structure
+
+The website will focus on New Castle County, DE, including towns, communities, and unincorporated locations.
+
+County Landing Page
+
+URL: /new-castle-county-delaware
+
+Title:
+Golf Carts for Sale and Rent in New Castle County, Delaware | New Castle Golf Carts
+
+Meta Description:
+"Explore golf carts for sale, rentals, and service in New Castle County, Delaware. Serving Wilmington, Newark, Middletown, and surrounding towns and communities."
+
+Content:
+
+Intro section about New Castle County golf carts.
+
+Link grid to towns, communities, and unincorporated areas.
+
+Call-to-action highlighting sales, rentals, and service.
+
+Towns and Incorporated Communities
+Primary Town Pages
+Town Name	URL Path
+Bear	/new-castle-county/bear
+Claymont	/new-castle-county/claymont
+Delaware City	/new-castle-county/delaware-city
+Hockessin	/new-castle-county/hockessin
+Middletown	/new-castle-county/middletown
+Montchanin	/new-castle-county/montchanin
+New Castle	/new-castle-county/new-castle
+Newark	/new-castle-county/newark
+Odessa	/new-castle-county/odessa
+Port Penn	/new-castle-county/port-penn
+Rockland	/new-castle-county/rockland
+Saint Georges	/new-castle-county/saint-georges
+Townsend	/new-castle-county/townsend
+Wilmington	/new-castle-county/wilmington
+Winterthur	/new-castle-county/winterthur
+Yorklyn	/new-castle-county/yorklyn
+Communities Section
+
+Communities will also have dedicated pages:
+
+Community	URL Path
+Bear Brookside	/new-castle-county/bear-brookside
+Edgemoor	/new-castle-county/edgemoor
+Glasgow	/new-castle-county/glasgow
+Greenville	/new-castle-county/greenville
+North Star	/new-castle-county/north-star
+Pike Creek	/new-castle-county/pike-creek
+Pike Creek Valley	/new-castle-county/pike-creek-valley
+Wilmington Manor	/new-castle-county/wilmington-manor
+
+(Note: Other small communities will be dynamically handled via JSON.)
+
+Unincorporated Areas
+
+Unincorporated areas must each have dedicated pages with URLs like:
+
+/new-castle-county/[slug]
+Example: /new-castle-county/augustine-beach
+
+Examples include:
+
+Ashland
+
+Augustine Beach
+
+Bellevue
+
+Blackbird
+
+Blue Ball
+
+Brackenville
+
+Christiana
+
+Corner Ketch
+
+Faulkland
+
+Harmony
+
+Minquadale
+
+Ogletown
+
+Pleasantville
+
+Red Lion
+
+Smyrna Landing
+
+Tybouts Corner
+
+Wrangle Hill
+
+Yorklyn (already in town list)
+
+Step 3: Page Content Rules
+
+Each page (town, community, or unincorporated area) must contain:
+
+H1 Example:
+Golf Carts in Bear, New Castle County, Delaware
+
+Meta Title:
+Golf Carts for Sale and Rentals in Bear, DE | New Castle Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Bear, Delaware. Serving New Castle County with premium electric and street-legal golf carts."
+
+Content Sections:
+
+Overview of services in that area.
+
+Link to county-wide services page.
+
+Call-to-action: “Call today for golf cart sales, rentals, and service.”
+
+Step 4: Dynamic JSON Data
+
+Create a locations.json file to centralize all location data for automated routing.
+
+{
+  "towns": [
+    { "name": "Bear", "slug": "bear" },
+    { "name": "Claymont", "slug": "claymont" },
+    { "name": "Delaware City", "slug": "delaware-city" },
+    { "name": "Hockessin", "slug": "hockessin" },
+    { "name": "Middletown", "slug": "middletown" },
+    { "name": "Montchanin", "slug": "montchanin" },
+    { "name": "New Castle", "slug": "new-castle" },
+    { "name": "Newark", "slug": "newark" },
+    { "name": "Odessa", "slug": "odessa" },
+    { "name": "Port Penn", "slug": "port-penn" },
+    { "name": "Rockland", "slug": "rockland" },
+    { "name": "Saint Georges", "slug": "saint-georges" },
+    { "name": "Townsend", "slug": "townsend" },
+    { "name": "Wilmington", "slug": "wilmington" },
+    { "name": "Winterthur", "slug": "winterthur" },
+    { "name": "Yorklyn", "slug": "yorklyn" }
+  ],
+  "communities": [
+    { "name": "Bear Brookside", "slug": "bear-brookside" },
+    { "name": "Edgemoor", "slug": "edgemoor" },
+    { "name": "Glasgow", "slug": "glasgow" },
+    { "name": "Greenville", "slug": "greenville" },
+    { "name": "North Star", "slug": "north-star" },
+    { "name": "Pike Creek", "slug": "pike-creek" },
+    { "name": "Pike Creek Valley", "slug": "pike-creek-valley" },
+    { "name": "Wilmington Manor", "slug": "wilmington-manor" }
+  ],
+  "unincorporated": [
+    { "name": "Ashland", "slug": "ashland" },
+    { "name": "Augustine Beach", "slug": "augustine-beach" },
+    { "name": "Bellevue", "slug": "bellevue" },
+    { "name": "Blackbird", "slug": "blackbird" },
+    { "name": "Blue Ball", "slug": "blue-ball" },
+    { "name": "Brackenville", "slug": "brackenville" },
+    { "name": "Christiana", "slug": "christiana" },
+    { "name": "Corner Ketch", "slug": "corner-ketch" },
+    { "name": "Red Lion", "slug": "red-lion" },
+    { "name": "Wrangle Hill", "slug": "wrangle-hill" },
+    { "name": "Minquadale", "slug": "minquadale" },
+    { "name": "Ogletown", "slug": "ogletown" },
+    { "name": "Tybouts Corner", "slug": "tybouts-corner" }
+  ]
+}
+
+Step 5: SEO Automation
+
+Implement rules to dynamically populate metadata:
+
+Dynamic <title>:
+
+<title>{`${pageH1} | New Castle Golf Carts`}</title>
+
+
+Dynamic <meta name="description">:
+
+"Explore golf carts for sale, rentals, and service in [Location], New Castle County, Delaware."
+
+
+OpenGraph (og:) Tags:
+
+Pull hero images per location for social previews.
+
+Auto-generate og:title and og:description based on the location.
+
+Step 6: Navigation
+
+Create a navigation menu with dropdowns:
+
+Main Menu:
+
+Home
+
+County Overview (/new-castle-county-delaware)
+
+Towns (dropdown from locations.json)
+
+Communities (dropdown from locations.json)
+
+Sales
+
+Rentals
+
+Service
+
+Contact
+
+Step 7: Image and Media Updates
+
+Replace all images with New Castle Golf Carts branded images.
+
+Use SEO-friendly file names, e.g.:
+
+wilmington-golf-cart-rental.jpg
+
+newark-electric-golf-cart.png
+
+Update alt text:
+
+"Street-legal golf cart in Middletown, Delaware"
+
+Step 8: Testing & Deployment
+
+Verify dynamic routing for all towns, communities, and unincorporated areas.
+
+Run Lighthouse checks for SEO, performance, and accessibility.
+
+Deploy to Replit and confirm DNS connects to NewCastleGolfCarts.com.
+
+Example: Wilmington Page
+
+URL: /new-castle-county/wilmington
+
+H1: Golf Carts in Wilmington, New Castle County, Delaware
+
+Title: Golf Carts for Sale and Rentals in Wilmington, DE | New Castle Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Wilmington, Delaware. Serving New Castle County with premium electric and street-legal golf carts."
+
+Step 9: Final QA Checklist
+
+Confirm no old brand references remain.
+
+Verify towns, communities, and unincorporated pages all load correctly.
+
+Ensure metadata dynamically updates per location.
+
+Confirm mobile responsiveness and speed optimization.
