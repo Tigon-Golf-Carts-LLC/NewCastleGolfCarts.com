@@ -50,7 +50,7 @@ export default function NewInventoryPage() {
         pageType="inventory"
         pageName="inventory"
         h1Text="Golf Cart Inventory"
-        canonicalUrl="https://delawaregolfcarts.com/inventory"
+        canonicalUrl="https://newcastlegolfcarts.com/inventory"
         ogType="website"
       />
       
@@ -287,11 +287,11 @@ export default function NewInventoryPage() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Montgomery County Service</CardTitle>
+                  <CardTitle>New Castle County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout Montgomery County and surrounding areas.
+                    Delivery and pickup available throughout New Castle County, Delaware and surrounding areas.
                   </p>
                 </CardContent>
               </Card>

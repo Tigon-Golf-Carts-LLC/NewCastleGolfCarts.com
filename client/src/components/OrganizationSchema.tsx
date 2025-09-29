@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "New Castle Golf Carts",
+      "description": "Premier golf cart dealership in New Castle County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Wilmington, Newark, Middletown, and all New Castle County communities.",
+      "url": "https://newcastlegolfcarts.com",
+      "logo": "https://newcastlegolfcarts.com/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png",
+      "image": "https://newcastlegolfcarts.com/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@newcastlegolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
+        "addressLocality": "New Castle",
         "addressRegion": "DE",
-        "postalCode": "19971",
+        "postalCode": "19720",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.7215",
-        "longitude": "-75.0760"
+        "latitude": "39.6626",
+        "longitude": "-75.5664"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Sussex County, Delaware"
+        "name": "New Castle County, Delaware"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/montcogolfcarts",
-        "https://www.instagram.com/montcogolfcarts",
-        "https://www.linkedin.com/company/montcogolfcarts"
+        "https://www.facebook.com/NewCastleGolfCarts/",
+        "https://www.instagram.com/newcastlegolfcarts",
+        "https://www.linkedin.com/company/newcastlegolfcarts"
       ]
     };
 
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Lehigh County Golf Carts"
+          "name": "New Castle Golf Carts"
         }
       } as any;
     }

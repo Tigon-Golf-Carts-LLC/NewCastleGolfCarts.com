@@ -167,7 +167,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Towns Served - Lackawanna County */}
+        {/* Towns Served - New Castle County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
             Delaware Locations We Serve
@@ -189,12 +189,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Delaware Golf Carts. All rights reserved. | 
+              © 2025 New Castle Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Delaware Golf Carts - Serving all Delaware locations with premium golf carts and exceptional service.
+              New Castle Golf Carts - Serving New Castle County, Delaware with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

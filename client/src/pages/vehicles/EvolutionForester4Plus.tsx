@@ -241,7 +241,7 @@ export default function EvolutionForester4Plus() {
               Ready to Experience the EVOLUTION® FORESTER 4 PLUS?
             </h2>
             <p className="text-xl mb-8">
-              Contact Bucks County Golf Carts today for pricing, availability, and to schedule a test drive.
+              Contact New Castle Golf Carts today for pricing, availability, and to schedule a test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -290,7 +290,7 @@ export default function EvolutionForester4Plus() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Bucks County Service</CardTitle>
+                  <CardTitle>New Castle County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
