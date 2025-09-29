@@ -50,8 +50,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/carbongolfcarts",
-    "https://www.instagram.com/carbongolfcarts"
+    "https://www.facebook.com/NewCastleGolfCarts/",
+    "https://www.instagram.com/newcastlegolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",

@@ -163,8 +163,8 @@ export default function SEOHead({
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
     updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://newcastlegolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@newcastlegolfcarts");
-    updateTwitterTag("twitter:creator", "@newcastlegolfcarts");
+    updateTwitterTag("twitter:site", "@NewCastleGolfCarts");
+    updateTwitterTag("twitter:creator", "@NewCastleGolfCarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
