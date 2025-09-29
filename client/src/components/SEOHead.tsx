@@ -56,7 +56,7 @@ export default function SEOHead({
   const title = finalSEO?.title || legacyTitle || "New Castle Golf Carts - Premier Electric Golf Cart Dealership";
   const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from New Castle County's premier dealership with expert sales, service, and rentals throughout New Castle County, Delaware. Call 1-844-844-6638.";
   const keywords = finalSEO?.keywords || legacyKeywords || "golf carts New Castle County, electric golf carts Delaware, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals Wilmington Newark Middletown";
-  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png";
   const ogImageWidth = finalSEO?.ogImageWidth || 1200;
   const ogImageHeight = finalSEO?.ogImageHeight || 630;
   useEffect(() => {
@@ -101,23 +101,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingFavicon.setAttribute("href", "/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      favicon.href = "/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      appleIcon.href = "/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -182,7 +182,7 @@ export default function SEOHead({
         "telephone": "1-844-844-6638",
         "email": "info@newcastlegolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://newcastlegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
+        "logo": "https://newcastlegolfcarts.com/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png",
         "image": `https://newcastlegolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",

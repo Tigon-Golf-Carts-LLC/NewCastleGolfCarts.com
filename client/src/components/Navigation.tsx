@@ -35,9 +35,11 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <Link href="/">
               <div className="cursor-pointer flex items-center space-x-3">
-                <div className="w-16 h-16 bg-theme-primary rounded-lg flex items-center justify-center">
-                  <div className="text-white font-bold text-lg">NC</div>
-                </div>
+                <img 
+                  src="/attached_assets/NEW CASTLE GOLF CARTS_1759166518349.png" 
+                  alt="New Castle Golf Carts Logo" 
+                  className="h-16 w-16 object-contain"
+                />
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
                   NEW CASTLE<br />
                   GOLF CARTS
