@@ -52,7 +52,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
         pageName="locations"
         h1Text={`${name} Golf Carts`}
         townName={name}
-        canonicalUrl={`https://delawaregolfcarts.com${municipality.url}`}
+        canonicalUrl={`https://newcastlegolfcarts.com${municipality.url}`}
         ogType="website"
       />
 
@@ -71,7 +71,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Delaware. Your trusted Delaware golf cart specialists.
+              in {name}, New Castle County. Your trusted New Castle County golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -97,8 +97,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Golf Cart Services in {name}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Comprehensive golf cart solutions for residents and businesses in {name}, Delaware. 
-                From sales to service, we're your local Delaware golf cart experts.
+                Comprehensive golf cart solutions for residents and businesses in {name}, New Castle County. 
+                From sales to service, we're your local New Castle County golf cart experts.
               </p>
             </div>
 
@@ -154,7 +154,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@newcastlegolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -168,7 +168,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Delaware</p>
+                        <p className="text-gray-600">{name} & New Castle County</p>
                       </div>
                     </div>
                   </div>
@@ -186,7 +186,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Delaware
+                We serve {name} and all surrounding areas in New Castle County
               </p>
             </div>
             
@@ -202,7 +202,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Primary Service Location</p>
-                          <p className="text-gray-600">{name}, Delaware</p>
+                          <p className="text-gray-600">{name}, New Castle County</p>
                         </div>
                       </div>
                       <div className="flex items-center">
@@ -216,7 +216,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">New Castle County & surrounding areas</p>
                         </div>
                       </div>
                     </div>
@@ -233,7 +233,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, New Castle County - New Castle Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -247,8 +247,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact New Castle Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of New Castle County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
