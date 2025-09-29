@@ -15,26 +15,26 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Lackawanna County Golf Carts",
+  "name": "New Castle Golf Carts",
   "alternateName": "CCGC",
-  "description": "Premier golf cart dealer in Lackawanna County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://lackawannagolfcarts.com",
-  "logo": "https://lackawannagolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
+  "description": "Premier golf cart dealer in New Castle County, Delaware specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://newcastlegolfcarts.com",
+  "logo": "https://newcastlegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
   "image": [
-    "https://lackawannagolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
-    "https://lackawannagolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+    "https://newcastlegolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
+    "https://newcastlegolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@newcastlegolfcarts.com",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Luzerne County"
+    "addressLocality": "New Castle County"
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "Delaware"
   },
   "serviceArea": {
     "@type": "GeoCircle",
@@ -85,12 +85,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://lackawannagolfcarts.com/#localbusiness",
-  "name": "Lehigh County Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Lehigh County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://newcastlegolfcarts.com/#localbusiness",
+  "name": "New Castle Golf Carts",
+  "description": "Premier golf cart dealer serving all New Castle County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://newcastlegolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@newcastlegolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -100,7 +100,7 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "DE",
     "addressCountry": "US",
     "addressLocality": "Lehigh County"
   },
@@ -144,10 +144,10 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://lackawannagolfcarts.com/#website",
-  "name": "Lehigh County Golf Carts",
-  "description": "Official website for Lehigh County Golf Carts - Pennsylvania's premier electric golf cart dealer",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://newcastlegolfcarts.com/#website",
+  "name": "New Castle Golf Carts",
+  "description": "Official website for New Castle Golf Carts - New Castle County's premier electric golf cart dealer",
+  "url": "https://newcastlegolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
@@ -244,7 +244,7 @@ export const generateServiceSchema = () => ({
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "Delaware"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -309,12 +309,12 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Ocean County Golf Carts",
-  "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
+  "name": "Contact New Castle Golf Carts",
+  "description": "Get in touch with New Castle Golf Carts for sales, service, rentals, and support",
   "url": "https://lackawannagolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts",
+    "name": "New Castle Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -325,7 +325,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "info@newcastlegolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -350,7 +350,7 @@ export const generateTownPageSchema = (townName: string) => ({
         "name": "Lehigh County",
         "containedInPlace": {
           "@type": "State",
-          "name": "Pennsylvania"
+          "name": "Delaware"
         }
       }
     }

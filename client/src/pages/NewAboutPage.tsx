@@ -15,7 +15,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Delaware counties with the best golf cart experience throughout the First State."
+      description: "Passionate about providing all New Castle County communities with the best golf cart experience throughout the region."
     },
     {
       name: "Sarah Martinez",
@@ -51,7 +51,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve all Delaware counties with personalized, community-focused service."
+      description: "Proud to serve all New Castle County communities with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -66,8 +66,8 @@ export default function NewAboutPage() {
         autoGenerate={true}
         pageType="about"
         pageName="about"
-        h1Text="About Delaware Golf Carts"
-        canonicalUrl="https://delawaregolfcarts.com/about"
+        h1Text="About New Castle Golf Carts"
+        canonicalUrl="https://newcastlegolfcarts.com/about"
         ogType="website"
       />
       
@@ -76,12 +76,12 @@ export default function NewAboutPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" style={getHeroBackgroundStyle("about")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Delaware Golf Carts
+              About New Castle Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Delaware's premier destination for premium golf carts, 
+              Since 2010, we've been New Castle County's premier destination for premium golf carts, 
               exceptional service, and unmatched customer care. Serving all municipalities 
-              across New Castle, Kent, and Sussex Counties with pride and professionalism.
+              throughout New Castle County with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -106,37 +106,37 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Delaware Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout all 
-                    of Delaware's three counties and diverse communities.
+                    Founded in 2010 in New Castle County, New Castle Golf Carts began with a simple mission: 
+                    to provide high-quality golf carts and exceptional service to customers throughout 
+                    New Castle County's diverse communities.
                   </p>
                   <p>
-                    Delaware stands as a unique state with just three counties, encompassing 
-                    everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities of Rehoboth Beach and Bethany Beach to historic towns like Lewes and New Castle.
+                    New Castle County stands as Delaware's most populous and diverse county, encompassing 
+                    everything from Wilmington's urban energy to the historic charm of New Castle, and from the 
+                    growing communities of Middletown and Newark to the picturesque towns along the Delaware River.
                   </p>
                   <p>
-                    Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
-                    the "First Town in the First State." Today, Delaware is equally 
-                    renowned for its pristine beaches, championship golf courses, beautiful communities from Wilmington to the coast, and thriving businesses that appreciate 
+                    New Castle County holds a special place in Delaware's history, home to Wilmington's corporate headquarters, 
+                    the University of Delaware in Newark, and historic New Castle. Today, New Castle County is equally 
+                    renowned for its championship golf courses, beautiful communities from Wilmington to the county's rural areas, and thriving businesses that appreciate 
                     premium recreational vehicles.
                   </p>
                   <p>
-                    With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the state's beautiful coastal and inland communities from Wilmington to Rehoboth Beach, Delaware attracts residents and visitors who 
+                    With New Castle County's excellent transportation network including I-95, I-495, and Route 1, 
+                    and the county's diverse communities from Wilmington to Bear, New Castle County attracts residents and visitors who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
-                    From the beach towns of Dewey Beach and Ocean View to the urban centers of Wilmington and Dover, we proudly serve all 
-                    Delaware municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
-                    less than the finest quality and service throughout the First State.
+                    From the established communities of Claymont and Elsmere to the growing areas of Middletown and Clayton, we proudly serve all 
+                    New Castle County municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
+                    less than the finest quality and service throughout New Castle County.
                   </p>
                 </div>
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Delaware</div>
+                    <div className="text-sm text-gray-600">Years Serving New Castle County</div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">1000+</div>

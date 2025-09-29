@@ -10,8 +10,8 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              Delaware's premier golf cart dealership serving customers across 
-              all Delaware counties with quality carts and expert service.
+              New Castle County's premier golf cart dealership serving customers across 
+              all New Castle County communities with quality carts and expert service.
             </p>
           </div>
 
@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="md:hidden">
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-              <p className="text-gray-600 text-sm">Email: info@delawaregolfcarts.com</p>
+              <p className="text-gray-600 text-sm">Email: info@newcastlegolfcarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,8 +65,8 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                Delaware's premier golf cart dealership serving customers across 
-                all Delaware counties with quality carts and expert service.
+                New Castle County's premier golf cart dealership serving customers across 
+                all New Castle County communities with quality carts and expert service.
               </p>
             </div>
 
@@ -126,7 +126,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-                <p className="text-gray-600 text-sm">Email: info@delawaregolfcarts.com</p>
+                <p className="text-gray-600 text-sm">Email: info@newcastlegolfcarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
