@@ -36,14 +36,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="Delaware Golf Carts Logo" 
+                alt="New Castle Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DELAWARE<br />
+                  NEW CASTLE<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -70,23 +70,28 @@ export default function Navigation() {
               {/* Counties Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Counties
+                  Locations
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/new-castle-county-golf-carts" className="w-full">
-                      New Castle County
+                    <Link href="/new-castle-county-delaware" className="w-full">
+                      County Overview
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/kent-county-golf-carts" className="w-full">
-                      Kent County
+                    <Link href="/wilmington-golf-carts" className="w-full">
+                      Wilmington
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-golf-carts" className="w-full">
-                      Sussex County
+                    <Link href="/newark-golf-carts" className="w-full">
+                      Newark
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/middletown-golf-carts" className="w-full">
+                      Middletown
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -156,28 +161,35 @@ export default function Navigation() {
                   {/* Mobile Counties Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Counties
+                      Locations
                     </div>
                     <Link
-                      href="/new-castle-county-golf-carts"
+                      href="/new-castle-county-delaware"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      New Castle County
+                      County Overview
                     </Link>
                     <Link
-                      href="/kent-county-golf-carts"
+                      href="/wilmington-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Kent County
+                      Wilmington
                     </Link>
                     <Link
-                      href="/sussex-county-golf-carts"
+                      href="/newark-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Sussex County
+                      Newark
+                    </Link>
+                    <Link
+                      href="/middletown-golf-carts"
+                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Middletown
                     </Link>
                   </div>
                   

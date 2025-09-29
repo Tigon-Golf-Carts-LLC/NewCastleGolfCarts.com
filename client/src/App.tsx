@@ -22,6 +22,7 @@ import NewServicesPage from "@/pages/NewServicesPage";
 import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
+import NewCastleCountyLandingPage from "@/pages/NewCastleCountyPage";
 
 // Delaware County Pages
 import NewCastleCountyPage from "@/pages/counties/NewCastleCountyPage";
@@ -166,6 +167,7 @@ export default function App() {
             <Route path="/terms" component={TermsOfServicePage} />
             
             {/* Delaware County Pages */}
+            <Route path="/new-castle-county-delaware" component={NewCastleCountyLandingPage} />
             <Route path="/new-castle-county-golf-carts" component={NewCastleCountyPage} />
             <Route path="/kent-county-golf-carts" component={KentCountyPage} />
             <Route path="/sussex-county-golf-carts" component={SussexCountyPage} />
