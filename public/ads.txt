@@ -1,14 +1,14 @@
-# ads.txt - Delaware Golf Carts
+# ads.txt - New Castle Golf Carts
 # Authorized Digital Sellers Declaration
 
 # ADVERTISING TRANSPARENCY DECLARATION
-# This file identifies authorized digital advertising sellers for delawaregolfcarts.com
+# This file identifies authorized digital advertising sellers for newcastlegolfcarts.com
 # in compliance with IAB Tech Lab ads.txt standard
 
 # BUSINESS ADVERTISING AUTHORIZATION
-# Company: Rehoboth Golf Carts
+# Company: New Castle Golf Carts
 # Industry: Electric Golf Cart & Low Speed Vehicle Dealership
-# Website: https://rehobothgolfcarts.com
+# Website: https://newcastlegolfcarts.com
 # Contact: 1-844-844-6638
 
 # GOOGLE ADVERTISING PLATFORMS (AUTHORIZED)
@@ -43,115 +43,27 @@ bing.com, EXAMPLE123456789, DIRECT, 5d62403b78aa5b02
 # BUSINESS CLASSIFICATION FOR ADVERTISING
 # Primary Industry: Automotive - Electric Vehicles
 # Secondary Industry: Recreation - Golf Equipment
-# Geographic Focus: Sussex County, Delaware
+# Geographic Focus: New Castle County, Delaware
 # Service Categories: Sales, Service, Rentals, Parts, Financing
 
 # ADVERTISING POLICY STATEMENT
-# Rehoboth Golf Carts maintains strict advertising standards:
+# New Castle Golf Carts maintains strict advertising standards:
 # - Honest and accurate product representation
 # - Transparent pricing without hidden fees
 # - Compliance with automotive advertising regulations
 # - Focus on environmental benefits of electric vehicles
 # - Local market emphasis on Delaware communities
 
-# AUTHORIZED ADVERTISING CONTENT THEMES
-# - Electric golf cart sales and features
-# - DENAGO and Evolution vehicle specifications
-# - Sussex County delivery and service areas
-# - Delaware LSV regulations and compliance
-# - Environmental benefits of electric transportation
-# - Local business expertise and experience
-# - Customer testimonials and satisfaction
-# - Seasonal promotions and financing options
+# GEOGRAPHIC ADVERTISING FOCUS
+# Primary Market: New Castle County (Wilmington, Newark, Middletown, Bear)
+# Secondary Markets: Kent County, Sussex County
+# Target Demographics: Residential, commercial, recreational, institutional
 
-# PROHIBITED ADVERTISING PRACTICES
-# - Misleading price representations
-# - Exaggerated performance claims
-# - Unauthorized use of manufacturer logos
-# - False geographic service area claims
-# - Competitor disparagement
-# - Environmental greenwashing
-# - Discriminatory targeting practices
+# CONTACT INFORMATION
+# Business: New Castle Golf Carts
+# Phone: 1-844-844-6638
+# Email: info@newcastlegolfcarts.com
+# Website: https://newcastlegolfcarts.com
+# Location: New Castle County, Delaware
 
-# ADVERTISING VERIFICATION
-# All advertising content must be verified by:
-# - Management approval for accuracy
-# - Compliance with Delaware business regulations
-# - Manufacturer brand guideline adherence
-# - Industry advertising standard compliance
-# - Truth in advertising principle adherence
-
-# CONTACT FOR ADVERTISING INQUIRIES
-# Business Development: 1-844-844-6638
-# Email: info@rehobothgolfcarts.com
-# Website: https://rehobothgolfcarts.com
-# Service Area: Sussex County, Delaware
-
-# ADVERTISING ATTRIBUTION
-# All advertisements must clearly identify:
-# - Rehoboth Golf Carts as advertiser
-# - Delaware business location
-# - Contact information (1-844-844-6638)
-# - Accurate service area representation
-# - Authorized dealer status for DENAGO and Evolution
-
-# DIGITAL ADVERTISING STANDARDS
-# Platform Compliance: IAB Tech Lab standards
-# Privacy: GDPR and CCPA compliant advertising
-# Tracking: Google Analytics 4 implementation
-# Transparency: Clear advertising disclosure
-# Accessibility: WCAG compliant ad content
-
-# ADVERTISING MEASUREMENT AND ANALYTICS
-# Primary Analytics: Google Analytics 4 (G-DTDH7LVGPN)
-# Tag Management: Google Tag Manager (GTM-NG5LKDC2)
-# Conversion Tracking: Lead generation and sales attribution
-# ROI Measurement: Cost per acquisition and lifetime value
-# Geographic Analysis: Sussex County market penetration
-
-# LOCAL ADVERTISING PARTNERSHIPS
-# Community Events: Sussex County automotive events
-# Business Associations: Delaware business directory listings
-# Industry Publications: Golf cart and electric vehicle media
-# Local Media: Delaware coastal region publications
-# Chamber of Commerce: Local business organization membership
-
-# SEASONAL ADVERTISING STRATEGY
-# Peak Season (Summer): Beach community rental focus
-# Off-Season (Winter): Personal purchase and service emphasis
-# Spring: Maintenance and preparation campaigns
-# Fall: End-of-season sales and winterization services
-
-# BRAND ADVERTISING GUIDELINES
-# DENAGO: Authorized dealer advertising permissions
-# Evolution: Authorized dealer advertising permissions
-# Rehoboth Golf Carts: Primary brand identity
-# Delaware Focus: Geographic market emphasis
-# Electric Vehicle: Environmental benefit messaging
-
-# ADVERTISING COMPLIANCE MONITORING
-# Regular Review: Monthly advertising content audit
-# Platform Monitoring: Active campaign performance review
-# Compliance Check: Quarterly regulatory compliance review
-# Customer Feedback: Advertising effectiveness assessment
-# Industry Standards: Ongoing best practice implementation
-
-# FUTURE ADVERTISING PLATFORMS
-# This ads.txt file will be updated as new advertising partnerships
-# are established and verified. All entries require management
-# approval and compliance verification before implementation.
-
-# CONTACT FOR ADS.TXT UPDATES
-# Technical Contact: Development team via Replit platform
-# Business Contact: 1-844-844-6638
-# Email Updates: info@rehobothgolfcarts.com
-# Authorization: Management approval required for all changes
-
-# LAST UPDATED: January 21, 2025
-# NEXT REVIEW: Quarterly or as needed for new advertising platforms
-# VERSION: 1.0 - Initial ads.txt implementation
-
-# This ads.txt file serves as a placeholder and declaration of advertising
-# standards while no active paid advertising campaigns are currently running.
-# File will be updated with actual seller IDs when advertising campaigns
-# are launched and properly authorized.
+# Last Updated: September 30, 2025

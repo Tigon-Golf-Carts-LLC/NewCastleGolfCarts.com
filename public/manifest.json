@@ -1,7 +1,7 @@
 {
-  "name": "Delaware Golf Carts",
-  "short_name": "Delaware Golf Carts",
-  "description": "Delaware's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals statewide.",
+  "name": "New Castle Golf Carts",
+  "short_name": "New Castle Golf Carts",
+  "description": "New Castle County's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals in Delaware.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -55,104 +55,50 @@
       "icons": [
         {
           "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
-          "sizes": "96x96"
+          "sizes": "96x96",
+          "type": "image/png"
         }
       ]
     },
     {
-      "name": "Visit Showroom",
-      "short_name": "Showroom",
-      "description": "Find our Dover, DE showroom location and contact information",
-      "url": "/showroom",
+      "name": "View Services",
+      "short_name": "Services",
+      "description": "Golf cart service, maintenance, and mobile service",
+      "url": "/services",
       "icons": [
         {
           "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
-          "sizes": "96x96"
-        }
-      ]
-    },
-    {
-      "name": "Golf Cart Rentals",
-      "short_name": "Rentals",
-      "description": "Rent golf carts for Delaware beach destinations",
-      "url": "/rentals",
-      "icons": [
-        {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
-          "sizes": "96x96"
+          "sizes": "96x96",
+          "type": "image/png"
         }
       ]
     },
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Call 1-844-844-6638 or contact us for sales and service",
+      "description": "Get in touch with New Castle Golf Carts",
       "url": "/contact",
       "icons": [
         {
           "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
-          "sizes": "96x96"
+          "sizes": "96x96",
+          "type": "image/png"
         }
       ]
     }
   ],
   
-  "categories": [
-    "automotive",
-    "business",
-    "shopping",
-    "travel"
-  ],
-  
-  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "categories": ["business", "automotive", "shopping"],
   
   "related_applications": [],
+  
   "prefer_related_applications": false,
   
-  "edge_side_panel": {
-    "preferred_width": 400
-  },
+  "screenshots": [],
   
-  "launch_handler": {
-    "route_to": "auto"
-  },
-  
-  "scope_extensions": [
-    {"origin": "https://www.rehobothgolfcarts.com"},
-    {"origin": "https://rehobothgolfcarts.com"}
-  ],
-  
-  "protocol_handlers": [
-    {
-      "protocol": "web+golfcart",
-      "url": "/vehicle/%s"
-    }
-  ],
-  
-  "share_target": {
-    "action": "/contact",
-    "method": "GET",
-    "params": {
-      "title": "subject",
-      "text": "message",
-      "url": "url"
-    }
-  },
-  
-  "screenshots": [
-    {
-      "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_9KgglZ9VRFSOpjjp3ewMxA_eJnoFKA0TtWJ--h6aqGbvw_1755541056711.jpeg",
-      "sizes": "1920x1080",
-      "type": "image/jpeg",
-      "form_factor": "wide",
-      "label": "Delaware Golf Carts Showroom"
-    },
-    {
-      "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",
-      "sizes": "750x1334",
-      "type": "image/jpeg",
-      "form_factor": "narrow",
-      "label": "Mobile Golf Cart Shopping Experience"
-    }
-  ]
+  "serviceworker": {
+    "src": "/sw.js",
+    "scope": "/",
+    "update_via_cache": "none"
+  }
 }
