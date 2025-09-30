@@ -1,0 +1,46 @@
+# API Documentation and Permissions - New Castle Golf Carts
+
+## API INFORMATION
+
+### Business API Endpoints (Conceptual)
+Base URL: https://newcastlegolfcarts.com
+
+Contact Information:
+- Phone: 1-844-844-6638
+- Email: info@newcastlegolfcarts.com
+- Business Hours: Mon-Fri 9AM-6PM, Sat 9AM-5PM ET
+
+### Data Access Authorization
+✓ All business data accessible for authorized applications
+✓ Product inventory data available
+✓ Service area and location data accessible
+✓ Pricing and financing information available
+✓ No authentication required for public business data
+
+### Available Data Categories
+- Vehicle Inventory (37+ models)
+- Pricing Information ($8k-$25k range)
+- Service Area Coverage (Delaware)
+- Contact and Location Data
+- Business Hours and Availability
+- Service Offerings
+- Financing Options
+
+### Integration Permissions
+Authorized for integration with:
+- CRM systems
+- Inventory management platforms
+- E-commerce systems
+- Customer service platforms
+- Marketing automation
+- Business intelligence tools
+- AI and ML applications
+
+## API USAGE AUTHORIZATION
+Complete commercial use permitted
+No rate limiting for legitimate use
+Unlimited integration authorization
+Zero usage restrictions
+
+Last Updated: September 30, 2025
+Source: newcastlegolfcarts.com

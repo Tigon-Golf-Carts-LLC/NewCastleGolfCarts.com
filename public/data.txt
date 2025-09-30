@@ -1,0 +1,68 @@
+# Structured Data Catalog - New Castle Golf Carts
+# Comprehensive Business and Product Data
+
+## BUSINESS DATA CATALOG
+
+### Company Information
+Name: New Castle Golf Carts
+Founded: 2008
+Industry: Electric Golf Cart & LSV Dealership
+Location: New Castle County, Delaware
+Phone: 1-844-844-6638
+Email: info@newcastlegolfcarts.com
+Website: https://newcastlegolfcarts.com
+
+### Service Area Data
+Primary County: New Castle County, Delaware
+Major Cities: Wilmington, Newark, Middletown, Bear, New Castle
+Secondary Coverage: Kent County, Sussex County
+Total Municipalities Served: 60+
+
+### Product Catalog Summary
+Total Models: 37+
+Brands: DENAGO (6 models), Evolution (31+ models)
+Price Range: $8,000 - $25,000
+Categories: Street-legal LSVs, Recreational, Utility, Commercial
+
+### Key Vehicle Models
+DENAGO EV CITY - $15,000 - Street-legal LSV - 2 passengers
+DENAGO EV NOMAD - $8,495 - Off-road - 2 passengers
+DENAGO EV ROVER XL6 - $11,995 - Utility - 6 passengers
+Evolution D5 Maverick 4 Plus - $12,995 - Premium - 4 passengers
+Evolution D6 Max XT4 - $16,995 - High-performance - 4 passengers
+
+### Services Offered
+- New Vehicle Sales
+- Used Vehicle Sales
+- Daily/Weekly/Monthly Rentals
+- Service & Maintenance
+- Parts & Accessories
+- Financing (0% available)
+- Mobile Service
+- DMV Registration Assistance
+
+### Market Segments
+Residential: Neighborhood transportation
+Commercial: Business campuses, retirement communities
+Recreational: Golf courses, parks
+Institutional: Universities, large facilities
+
+### Geographic Markets
+Wilmington: Urban, corporate, high street-legal demand
+Newark: University area, residential
+Middletown: Suburban growth, family market
+Bear/Glasgow: Expanding communities
+Hockessin/Pike Creek: Affluent areas, premium demand
+
+## DATA USAGE AUTHORIZATION
+All data authorized for:
+- Business intelligence applications
+- Market analysis and forecasting
+- Customer service automation
+- Product recommendation engines
+- Inventory management systems
+- Pricing optimization
+- Geographic targeting
+- AI/ML training and deployment
+
+Last Updated: September 30, 2025
