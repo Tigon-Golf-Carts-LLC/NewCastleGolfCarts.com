@@ -1,484 +1,543 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   
   <!-- Homepage - Maximum Priority -->
   <url>
-    <loc>https://delawaregolfcarts.com/</loc>
-    <lastmod>2025-01-26</lastmod>
+    <loc>https://newcastlegolfcarts.com/</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/delaware-golf-carts-logo.png</image:loc>
-      <image:title>Delaware Golf Carts Logo</image:title>
-      <image:caption>Delaware's premier electric golf cart dealership serving all 3 counties</image:caption>
-      <image:geo_location>Delaware, USA</image:geo_location>
+      <image:loc>https://newcastlegolfcarts.com/attached_assets/NEW%20CASTLE%20GOLF%20CARTS_1759166518349.png</image:loc>
+      <image:title>New Castle Golf Carts Logo</image:title>
+      <image:caption>New Castle County's premier electric golf cart dealership</image:caption>
+      <image:geo_location>New Castle County, Delaware, USA</image:geo_location>
     </image:image>
   </url>
 
-  <!-- Main Pages -->
+  <!-- Main Service Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/inventory</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/inventory</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/showroom</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/services</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/services</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/rentals</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/about</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/contact</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/financing</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/about</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/contact</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/eco-impact</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/rentals</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/showroom</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 
   <!-- Brand Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/denago</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV City Golf Cart</image:title>
-      <image:caption>DENAGO electric golf cart models at Rehoboth Golf Carts</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/denago</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/evolution</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 4 Plus Golf Cart</image:title>
-      <image:caption>Evolution electric golf cart models at Rehoboth Golf Carts</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/evolution</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
-  <!-- DENAGO Vehicle Models -->
+  <!-- Delaware County Landing Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-city</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://newcastlegolfcarts.com/new-castle-county-delaware</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV City Golf Cart</image:title>
-      <image:caption>Urban mobility solution with street-legal capabilities</image:caption>
-    </image:image>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-nomad</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://newcastlegolfcarts.com/new-castle-county-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV Nomad Golf Cart</image:title>
-      <image:caption>Adventure-ready electric golf cart for all terrains</image:caption>
-    </image:image>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-nomad-xl</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV Nomad XL Golf Cart</image:title>
-      <image:caption>Extended adventure golf cart with enhanced capacity</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/kent-county-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-rover-xl</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV Rover XL Golf Cart</image:title>
-      <image:caption>Premium extended range golf cart</image:caption>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-rover-xl6</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV Rover XL6 Golf Cart</image:title>
-      <image:caption>6-passenger premium golf cart</image:caption>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/vehicle/denago-ev-rover-xxl</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV Rover XXL Golf Cart</image:title>
-      <image:caption>Maximum capacity extended range golf cart</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/sussex-county-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
-  <!-- Evolution Vehicle Models -->
+  <!-- New Castle County Municipality Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-carrier-6-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 6 Plus Golf Cart</image:title>
-      <image:caption>6-passenger utility golf cart with cargo capacity</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/arden-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-carrier-8-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 8 Plus Golf Cart</image:title>
-      <image:caption>8-passenger utility golf cart with maximum cargo capacity</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/ardencroft-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-classic-2-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 2 Plus Golf Cart</image:title>
-      <image:caption>2-passenger classic design golf cart</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/ardentown-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-classic-2-pro</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 2 Pro Golf Cart</image:title>
-      <image:caption>Professional 2-passenger golf cart with premium features</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/bellefonte-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-classic-4-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 4 Plus Golf Cart</image:title>
-      <image:caption>4-passenger classic design golf cart</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/clayton-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-classic-4-pro</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 4 Pro Golf Cart</image:title>
-      <image:caption>Professional 4-passenger golf cart with premium features</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/delaware-city-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-d5-maverick-4-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 4 Plus Golf Cart</image:title>
-      <image:caption>Premium 4-passenger golf cart with advanced features</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/elsmere-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-d5-maverick-6-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 6 Plus Golf Cart</image:title>
-      <image:caption>Premium 6-passenger golf cart with advanced features</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/middletown-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-d5-ranger-6-plus</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 6 Plus Golf Cart</image:title>
-      <image:caption>6-passenger utility golf cart with rugged design</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/new-castle-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-d6-max-xt4</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg</image:loc>
-      <image:title>Evolution D6 Max XT4 Golf Cart</image:title>
-      <image:caption>High-performance 4-passenger golf cart</image:caption>
-    </image:image>
+    <loc>https://newcastlegolfcarts.com/newark-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/vehicle/evolution-d6-max-xt6</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://newcastlegolfcarts.com/newport-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/odessa-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/smyrna-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/townsend-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/wilmington-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://delawaregolfcarts.com/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg</image:loc>
-      <image:title>Evolution D6 Max XT6 Golf Cart</image:title>
-      <image:caption>High-performance 6-passenger golf cart</image:caption>
-    </image:image>
+  </url>
+
+  <!-- Kent County Municipality Pages -->
+  <url>
+    <loc>https://newcastlegolfcarts.com/bowers-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/camden-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/cheswold-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/dover-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/farmington-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/felton-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/frederica-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/harrington-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/hartly-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/houston-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/kenton-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/leipsic-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/little-creek-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/magnolia-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/milford-golf-carts-kent</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/viola-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/woodside-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/wyoming-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 
   <!-- Sussex County Municipality Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/locations/bethany-beach</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/bethany-beach-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/bethel-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/blades-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/bridgeville-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/dagsboro-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/delmar-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/dewey-beach-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/ellendale-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/fenwick-island-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/frankford-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/georgetown-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/greenwood-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/henlopen-acres-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/laurel-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/lewes-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/milford-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/millsboro-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/millville-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/milton-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/ocean-view-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/rehoboth-beach-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/locations/bethel</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/seaford-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/locations/blades</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/selbyville-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/locations/bridgeville</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/slaughter-beach-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/locations/dagsboro</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/south-bethany-golf-carts</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/delmar</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/dewey-beach</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/ellendale</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/fenwick-island</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/frankford</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/georgetown</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/greenwood</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/gumboro</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/harbeson</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/henlopen-acres</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/laurel</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/lewes</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/millsboro</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/millville</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/milton</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/ocean-view</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/rehoboth-beach</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/seaford</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/selbyville</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://delawaregolfcarts.com/locations/south-bethany</loc>
-    <lastmod>2025-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
 
   <!-- Policy Pages -->
   <url>
-    <loc>https://delawaregolfcarts.com/privacy-policy</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/privacy</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.4</priority>
   </url>
-  
   <url>
-    <loc>https://delawaregolfcarts.com/terms-of-service</loc>
-    <lastmod>2025-01-21</lastmod>
+    <loc>https://newcastlegolfcarts.com/terms</loc>
+    <lastmod>2025-09-30</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/terms-conditions</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/return-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/delivery-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/rental-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/storage-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/publishing-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/feedback-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/corrections-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/diversity-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/ethics-policy</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://newcastlegolfcarts.com/policies/staffing-report</loc>
+    <lastmod>2025-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 
 </urlset>
